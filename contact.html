@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact & Register | Robotics Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Form-specific styles that complement your existing CSS */
+    .contact-section {
+      padding: 70px 0;
+    }
+
+    .form-container {
+      background: rgba(18, 30, 53, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(0, 247, 255, 0.15);
+    }
+
+    .form-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .form-header h2 {
+      font-size: 2.2rem;
+      color: var(--text-white);
+      margin-bottom: 12px;
+    }
+
+    .form-header p {
+      color: var(--text-gray);
+      opacity: 0.9;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(10, 18, 32, 0.6);
+      color: var(--text-light);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(0, 247, 255, 0.2);
+    }
+
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 15px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .success-message {
+      display: none;
+      background: rgba(0, 247, 255, 0.15);
+      border: 1px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      padding: 20px;
+      border-radius: 16px;
+      text-align: center;
+      margin-top: 20px;
+      font-weight: 600;
+    }
+
+    /* Contact Info */
+    .contact-info h3 {
+      color: var(--text-white);
+      margin-bottom: 25px;
+      font-size: 1.6rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 22px;
+    }
+
+    .contact-item i {
+      color: var(--accent-cyan);
+      font-size: 1.3rem;
+      margin-right: 15px;
+      min-width: 24px;
+      margin-top: 4px;
+    }
+
+    .contact-text h4 {
+      margin-bottom: 4px;
+      color: var(--text-light);
+    }
+
+    .contact-text p {
+      margin: 0;
+      color: var(--text-gray);
+    }
+
+    .social-links-contact {
+      display: flex;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .social-links-contact a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-light);
+      transition: all 0.3s;
+    }
+
+    .social-links-contact a:hover {
+      background: var(--accent-cyan);
+      color: var(--bg-gradient-start);
+      transform: translateY(-3px);
+    }
+
+    /* Map Placeholder */
+    .map-placeholder {
+      height: 250px;
+      background: linear-gradient(135deg, #0c1427, #121e35);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      margin-top: 30px;
+      border: 1px dashed rgba(0, 247, 255, 0.3);
+    }
+
+    /* CTA Footer */
+    .cta-footer {
+      text-align: center;
+      padding: 70px 0 40px;
+    }
+
+    .cta-footer h2 {
+      font-size: 2rem;
+      color: var(--text-white);
+      margin-bottom: 25px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Robotics <span>Hub</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="height: 50vh; background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=85'); background-size: cover; background-position: center;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(12,20,39,0.4), rgba(18,30,53,0.9)); z-index: 1;"></div>
+    <div class="hero-content" style="z-index: 2; text-align: center; color: white; padding-top: 0;">
+      <h1 style="font-size: 2.8rem; margin-bottom: 15px;">Get in Touch or Enroll Today</h1>
+      <p style="font-size: 1.25rem; max-width: 750px; margin: 0 auto; opacity: 0.95;">
+        Have questions or ready to join our robotics training? Fill out the form below and our team will get back to you shortly.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact & Registration Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="form-container">
+          <div class="form-header">
+            <h2>Register for a Course</h2>
+            <p>Fill out the form to begin your robotics journey.</p>
+          </div>
+          <form id="contactForm" action="register.php" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email"name="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="course">Select Course *</label>
+              <select id="course" name="course" class="form-control" required>
+                <option value="">-- Choose a course --</option>
+                <option value="arduino">Arduino Fundamentals</option>
+                <option value="robotics">Robotics Design & Control</option>
+                <option value="iot">Embedded Systems & IoT</option>
+                <option value="ai">AI in Robotics</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Start Date</label>
+              <input type="date" id="date" name="date" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="message">Additional Notes</label>
+              <textarea id="message" name="message" class="form-control" placeholder="Tell us about your goals or questions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Register Now</button>
+            <div id="successMessage" class="success-message">
+              Thank you for reaching out! Our team will contact you soon with more details.
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="contact-text">
+              <h4>Address</h4>
+              <p>Robotics hub, Tech Innovation Hub, Kumasi, Ghana</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div class="contact-text">
+              <h4>Email</h4>
+              <p>info@roboticshub.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div class="contact-text">
+              <h4>Phone</h4>
+              <p>+233 0559246542</p>
+            </div>
+          </div>
+
+          <div class="social-links-contact">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+
+          <!-- Optional Map -->
+          <div class="map-placeholder">
+            <!-- Replace with Google Maps embed when ready -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3849.9288361015265!2d-1.577558680192001!3d6.679057389930957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb95b5550758a9%3A0xfea9c62a5a81cf!2sAfrica%20Hall!5e0!3m2!1sen!2sgh!4v1760613844237!5m2!1sen!2sgh" width="600" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta-footer">
+    <h2>Join the next generation of innovators. Start your robotics<br> journey with Robotics Hub today!</h2>
+    <a href="courses.html" class="btn">View All Courses</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h3>Robotics <span>Hub</span></h3>
+          <p>Building the next generation of innovators, one robot at a time.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p><i class="fas fa-envelope"></i> admin@edemporia.com</p>
+          <p><i class="fas fa-phone"></i> +233 559246542</p>
+          <p><i class="fas fa-map-marker-alt"></i>KNUST,Kumasi</p>
+        </div>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com/groups/351994643955858" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/robotics.hub/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@ed_emporia" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.linkedin.com/company/ed-emporia/posts/?feedView=all" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Robotics Hub Training Center. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+</html>

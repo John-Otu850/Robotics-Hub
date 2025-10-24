@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Robotics Hub | Robotics & Arduino Training</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS for Hero Section -->
+  <style>
+    .hero-banner {
+      height: 80vh;
+      background-image: url('https://images.unsplash.com/photo-1581291518699-7376d8a78233?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .hero-banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(12, 20, 39, 0.4), rgba(18, 30, 53, 0.92));
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 850px;
+      padding: 0 20px;
+      color: white;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      margin-bottom: 20px;
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (max-width: 768px) {
+      .hero-banner {
+        height: 70vh;
+      }
+      .hero-content h1 {
+        font-size: 2.4rem;
+      }
+      .hero-content p {
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Robotics <span>Hub</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – Now with working image -->
+   
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Innovating Minds Through Robotics and Arduino Education.</h1>
+      <p>Empowering students with practical skills to design, code, and build intelligent machines.</p>
+      <a href="courses.html" class="btn btn-primary">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- Rest of your page remains unchanged -->
+  <!-- About, Courses, Features, Testimonials, Footer -->
+
+  <!-- About Preview -->
+  <section class="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Our Mission</h2>
+          <p>At Robotics Hub, we believe innovation begins with hands-on experience. Our training center fosters curiosity, critical thinking, and real-world problem-solving through immersive robotics and embedded systems education.</p>
+          <p>We guide students from blinking an LED to building autonomous robots — all in a collaborative, future-ready learning environment.</p>
+          <a href="about.html" class="btn">Learn More</a>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Instructor teaching Arduino to students">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Courses -->
+  <section class="courses">
+    <div class="container">
+      <h2>Featured Courses</h2>
+      <div class="courses-grid">
+        <div class="course-card">
+          <img src="images/sensor.jpg" alt="Arduino Fundamentals">
+          <div class="course-body">
+            <h3>Arduino Fundamentals</h3>
+            <p>Learn to program microcontrollers, interface sensors, and control actuators through hands-on labs.</p>
+            <a href="courses.html#arduino" class="btn">View Details</a>
+          </div>
+        </div>
+        <div class="course-card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Robotics Design and Control">
+          <div class="course-body">
+            <h3>Robotics Design and Control</h3>
+            <p>Design, assemble, and program mobile robots with chassis, motors, and autonomous navigation logic.</p>
+            <a href="courses.html#robotics" class="btn">View Details</a>
+          </div>
+        </div>
+        <div class="course-card">
+          <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="IoT System Development">
+          <div class="course-body">
+            <h3>IoT System Development</h3>
+            <p>Build internet-connected devices using Arduino, Wi-Fi modules, and cloud platforms.</p>
+            <a href="courses.html#iot" class="btn">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features">
+    <div class="container">
+      <h2>Why Choose Us</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3>Expert Instructors</h3>
+          <p>Learn from engineers, educators, and robotics competition mentors.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Hands-On Projects</h3>
+          <p>Every lesson ends with a build — no passive learning.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Recognized Certification</h3>
+          <p>Earn a verified certificate to showcase your skills.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>Innovation-Driven Learning</h3>
+          <p>Solve real challenges like smart agriculture, assistive tech, and automation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Student Success Stories</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p>“I built my first line-following robot in just 4 weeks! The instructors made complex concepts feel simple.”</p>
+          <h4>— Aisha K., Age 16</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>“This training gave me the confidence to compete in national robotics challenges — and win!”</p>
+          <h4>— Dev R., Age 18</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>“As a teacher, I now bring Arduino labs to my own classroom thanks to NexaBot’s educator program.”</p>
+          <h4>— Mr. Adams, STEM Educator</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h3>Robotics <span>Hub</span></h3>
+          <p>Building the next generation of innovators, one robot at a time.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p><i class="fas fa-envelope"></i>admin@edemporia.com</p>
+          <p><i class="fas fa-phone"></i>+233 559246542</p>
+          <p><i class="fas fa-map-marker-alt"></i>KNUST,Kumasi</p>
+        </div>
+      </div>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Robotics Hub Training Center. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll and fade-in (same as before)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = 1;
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('section:not(.hero-banner)').forEach(section => {
+        section.style.opacity = 0;
+        section.style.transform = 'translateY(30px)';
+        section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>
